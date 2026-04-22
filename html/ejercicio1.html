@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Configuración básica del documento -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO básico -->
+  <title>Reservar mesa | Hamburguesería ÑAM ÑAM en Cádiz</title>
+  <meta name="description" content="Reserva tu mesa en Hamburguesería ÑAM ÑAM, disfruta de hamburguesas frente al mar en Cádiz. Elige fecha, hora y número de personas fácilmente.">
+  <meta name="keywords" content="hamburguesería, reservar mesa, Cádiz, hamburguesas, restaurante frente al mar, comida">
+  <meta name="author" content="Hamburguesería ÑAM ÑAM">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph para compartir en redes -->
+  <meta property="og:title" content="Reserva tu mesa | Hamburguesería ÑAM ÑAM">
+  <meta property="og:description" content="Haz tu reserva en Hamburguesería ÑAM ÑAM y ven a saborear frente al mar en Cádiz.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="../fotos/logo-hamburguesa-playa.jpg">
+
+  <!-- Icono -->
+  <link rel="shortcut icon" href="../fotos/logo-hamburguesa-playa.jpg" type="image/x-icon">
+
+  <!-- Hoja de estilos -->
+  <link rel="stylesheet" href="../css/ejercicio2.css">
+</head>
+
+<body>
+  <!-- Enlace de salto para accesibilidad -->
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- Cabecera principal -->
+  <header class="site-header">
+    <div class="cabecera">
+      <a href="../index.html" aria-label="Ir a la página de inicio de Hamburguesería ÑAM ÑAM">
+        <img src="../fotos/logo hamburguesa playa.jpg" alt="Logo de Hamburguesería ÑAM ÑAM" width="250" height="250">
+      </a>
+    </div>
+
+    <!-- Navegación principal -->
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="../index.html">Inicio</a>
+      <a href="../index.html#menu">Carta</a>
+      <a href="#reserva">Reservas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- Hero / presentación -->
+    <section class="hero" aria-label="Presentación del restaurante">
+      <div class="hero__content">
+        <h1>Reserva tu mesa en Hamburguesería ÑAM ÑAM</h1>
+        <p>Ven a saborear frente al mar y disfruta de una experiencia única en Cádiz.</p>
+      </div>
+    </section>
+  </header>
+
+  <!-- Contenido principal -->
+  <main id="contenido-principal">
+    <section id="reserva" class="reserva-section" aria-labelledby="titulo-reserva">
+      <div class="container">
+        <h2 id="titulo-reserva">Reserva tu mesa</h2>
+        <p class="intro-text">
+          Completa el formulario y te enviaremos un correo de confirmación con los detalles de tu reserva.
+        </p>
+
+        <!-- Formulario principal -->
+        <form class="reserva-form" action="#" method="post" autocomplete="on">
+          <fieldset>
+            <legend>Datos de la reserva</legend>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="fecha">Fecha</label>
+                <input type="date" id="fecha" name="fecha" required>
+              </div>
+
+              <div class="form-group">
+                <label for="hora">Hora disponible</label>
+                <select id="hora" name="hora" required>
+                  <option value="">Selecciona una hora</option>
+                  <option value="13:00">13:00</option>
+                  <option value="13:30">13:30</option>
+                  <option value="14:00">14:00</option>
+                  <option value="14:30">14:30</option>
+                  <option value="15:00">15:00</option>
+                  <option value="15:30">15:30</option>
+                  <option value="20:00">20:00</option>
+                  <option value="20:30">20:30</option>
+                  <option value="21:00">21:00</option>
+                  <option value="21:30">21:30</option>
+                  <option value="22:00">22:00</option>
+                  <option value="22:30">22:30</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="personas">Número de personas</label>
+                <select id="personas" name="personas" required>
+                  <option value="">Selecciona cuántas personas sois</option>
+                  <option value="1">1 persona</option>
+                  <option value="2">2 personas</option>
+                  <option value="3">3 personas</option>
+                  <option value="4">4 personas</option>
+                  <option value="5">5 personas</option>
+                  <option value="6">6 personas</option>
+                  <option value="7">7 personas</option>
+                  <option value="8">8 personas</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Datos personales</legend>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="nombreapellidos">Nombre completo</label>
+                <input type="text" id="nombreapellidos" name="nombreapellidos" placeholder="Ej. María García López" required>
+              </div>
+
+              <div class="form-group">
+                <label for="celectronico">Correo electrónico</label>
+                <input type="email" id="celectronico" name="celectronico" placeholder="ejemplo@correo.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Ej. 656 963 541" pattern="[0-9\s+]{9,15}" required>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="submit">Confirmar reserva</button>
+          </div>
+        </form>
+
+        <!-- Información adicional -->
+        <aside class="info-box" aria-label="Información sobre la confirmación">
+          <p>
+            Una vez realizada la reserva, recibirás un correo de confirmación en tu e-mail.
+          </p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+ <!-- Pie de página -->
+    <footer>
+        <div class="logo">
+            <img src="../fotos/logo_hamburguesa_playa-removebg-preview.png" alt="Logo de ÑAM ÑAM" width="160" height="160" loading="lazy">
+        </div>
+
+        <section class="pie" aria-labelledby="titulo-footer">
+            <h2 id="titulo-footer">Información de contacto</h2>
+            <a href="#">Suscríbete a la newsletter</a>
+            <a href="#">Política de privacidad</a>
+            <a href="#">Política de cookies</a>
+
+            <h3>Teléfono</h3>
+            <p><a href="tel:+34656963541">+34 656 96 35 41</a></p>
+
+            <h3>Email</h3>
+            <p><a href="mailto:namnam@namnam.es">namnam@namnam.es</a></p>
+
+            
+            <div class="redes-sociales">
+                <a href="#" aria-label="Instagram de ÑAM ÑAM">
+                    <img src="../fotos/logoinstagran (2).png" alt="Instagram de ÑAM ÑAM" width="40" height="40" loading="lazy">
+                </a>
+                <a href="#" aria-label="Facebook de ÑAM ÑAM">
+                    <img src="../fotos/logofacebook (2).png" alt="Facebook de ÑAM ÑAM" width="40" height="40" loading="lazy">
+                </a>
+            </div>
+        </section>
+
+        <section class="mapa" aria-label="Ubicación del restaurante">
+            <h2>Ubicación</h2>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3206.2207865626947!2d-6.299442!3d36.529743!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0dd157db19f4cb%3A0x2f7c1fdbfc0c1c65!2sC%C3%A1diz!5e0!3m2!1ses!2ses!4v1710000000000!5m2!1ses!2ses"
+                width="300"
+                height="200"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Mapa de ubicación de la hamburguesería ÑAM ÑAM en Cádiz">
+            </iframe>
+        </section>
+    </footer>
+</body>
+</html>
